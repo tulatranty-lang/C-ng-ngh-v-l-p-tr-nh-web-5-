@@ -1,0 +1,67 @@
+body{
+	margin: 0;
+	padding: 0;
+	font-family: sans-serif;
+	background: #ecf0f1;
+}
+a:link, a:visited{
+	color: #2980b9;
+	text-decoration: none;
+}
+a:hover, a:active{
+	text-decoration: underline;
+	color: #e74c3c;
+}
+
+#container{
+	width: 400px;
+	margin: 20px auto;
+	padding: 10px;
+	border-radius: 5px;
+	border: 1px solid #7f8c8d;
+	background: #fff;
+}
+#product-img{
+	float: left;
+	width: 70%;
+}
+#rating-info{
+	float: left;
+	width: 30%;
+	padding: 0;
+	list-style-type: none;
+}
+.clear-fx{
+	clear: both;
+}
+.product-info{
+	border-bottom: 1px solid #bdc3c7;
+	margin-bottom: 10px;
+}
+#submit-button{
+	padding: 5px 20px;
+	margin-top: 10px;
+}
+h1{
+	background: #3498db;
+	padding: 10px 0;
+}
+h1 a:link, h1 a:visited{
+	color: #fff;
+}
+/* Cố định kích thước ảnh và căn trái để phần "Đánh giá" nằm bên phải ảnh */
+.product-item img, 
+img {
+    width: 120px;
+    height: auto;
+    float: left;
+    margin-right: 15px;
+}
+
+/* Xử lý tràn khung cho từng khối sản phẩm */
+.product-item {
+    clear: both;
+    overflow: hidden;
+    padding: 10px 0;
+    border-bottom: 1px solid #ccc;
+}
